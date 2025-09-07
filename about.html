@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Wednesday - Netflix Series</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background with overlay -->
+    <div class="background-overlay"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-skull me-2"></i>
+                <span>Wednesday</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="episodes.html">Episodes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="characters.html">Characters</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About Wednesday</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search Wednesday...">
+                    <button class="btn btn-outline-warning me-2" type="submit">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <div class="login-btn-container">
+                        <a href="login.html" class="btn btn-warning">
+                            <i class="fas fa-sign-in-alt me-1"></i> Login
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Header -->
+        <section class="page-header py-5 mt-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <h1 class="display-4 fw-bold text-warning mb-3">About Wednesday</h1>
+                        <p class="lead text-light">Discover the dark and mysterious world of Wednesday Addams</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Hero Section -->
+        <section class="about-hero py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4">
+                        <div class="hero-image position-relative">
+                            <img src="https://i.pinimg.com/1200x/44/e9/8c/44e98ce006d8f385f9fb63442f41a649.jpg" 
+                                 alt="Wednesday Addams" 
+                                 class="img-fluid rounded shadow-lg">
+                            <div class="hero-overlay position-absolute bottom-0 start-0 end-0 p-4">
+                                <blockquote class="blockquote text-warning mb-0">
+                                    <p class="mb-2">"I am not interested in popularity contests. I am interested in solving mysteries."</p>
+                                    <footer class="blockquote-footer text-light">Wednesday Addams</footer>
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h2 class="h1 text-warning mb-4">Welcome to the Dark Side</h2>
+                        <p class="lead text-light mb-4">Step into the mysterious world of Wednesday Addams as she navigates the supernatural halls of Nevermore Academy. This gothic coming-of-age story combines dark humor, supernatural mystery, and teenage drama in a way that only Tim Burton could envision.</p>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-magic text-warning me-3 fs-4"></i>
+                                    <span class="text-light">Supernatural Elements</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-graduation-cap text-warning me-3 fs-4"></i>
+                                    <span class="text-light">Coming of Age</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-skull text-warning me-3 fs-4"></i>
+                                    <span class="text-light">Dark Humor</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-search text-warning me-3 fs-4"></i>
+                                    <span class="text-light">Mystery Solving</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Series Information Table -->
+        <section class="series-info py-5">
+            <div class="container">
+                <h2 class="text-center text-warning mb-5">Series Information</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="table-responsive">
+                            <table class="table table-dark table-striped table-hover">
+                                <thead class="table-warning">
+                                    <tr>
+                                        <th scope="col"><i class="fas fa-info-circle me-2"></i>Details</th>
+                                        <th scope="col"><i class="fas fa-star me-2"></i>Information</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Title</strong></td>
+                                        <td>Wednesday</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Genre</strong></td>
+                                        <td>Supernatural Mystery, Dark Comedy, Coming-of-Age</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Creator</strong></td>
+                                        <td>Alfred Gough, Miles Millar</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Executive Producer</strong></td>
+                                        <td>Tim Burton</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Main Cast</strong></td>
+                                        <td>Jenna Ortega, Gwendoline Christie, Riki Lindhome, Jamie McShane</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Network</strong></td>
+                                        <td>Netflix</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Release Date</strong></td>
+                                        <td>November 23, 2022</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Episodes</strong></td>
+                                        <td>8 episodes (Season 1)</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Runtime</strong></td>
+                                        <td>45-55 minutes per episode</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Filming Location</strong></td>
+                                        <td>Romania and New Jersey, USA</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Character Overview Table -->
+        <section class="character-overview py-5">
+            <div class="container">
+                <h2 class="text-center text-warning mb-5">Main Characters</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-12">
+                        <div class="table-responsive">
+                            <table class="table table-dark table-striped table-hover">
+                                <thead class="table-warning">
+                                    <tr>
+                                        <th scope="col"><i class="fas fa-user me-2"></i>Character</th>
+                                        <th scope="col"><i class="fas fa-theater-masks me-2"></i>Actor/Actress</th>
+                                        <th scope="col"><i class="fas fa-info me-2"></i>Description</th>
+                                        <th scope="col"><i class="fas fa-magic me-2"></i>Abilities</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Wednesday Addams</strong></td>
+                                        <td>Jenna Ortega</td>
+                                        <td>Intelligent, dark, and mysterious teenager with emerging psychic abilities</td>
+                                        <td>Psychic visions, exceptional intelligence</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Enid Sinclair</strong></td>
+                                        <td>Emma Myers</td>
+                                        <td>Wednesday's cheerful werewolf roommate at Nevermore Academy</td>
+                                        <td>Werewolf transformation, enhanced senses</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Principal Larissa Weems</strong></td>
+                                        <td>Gwendoline Christie</td>
+                                        <td>Principal of Nevermore Academy, former classmate of Morticia</td>
+                                        <td>Shapeshifting abilities</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Gomez Addams</strong></td>
+                                        <td>Luis Guzmán</td>
+                                        <td>Wednesday's father, former Nevermore student</td>
+                                        <td>Fencing skills, charm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Morticia Addams</strong></td>
+                                        <td>Catherine Zeta-Jones</td>
+                                        <td>Wednesday's mother, former Nevermore student</td>
+                                        <td>Botanical knowledge, elegance</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Production Details -->
+        <section class="production-details py-5">
+            <div class="container">
+                <h2 class="text-center text-warning mb-5">Production Details</h2>
+                <div class="row">
+                    <div class="col-lg-6 mb-4">
+                        <div class="card bg-dark border-warning h-100">
+                            <div class="card-header bg-warning text-dark">
+                                <h5 class="card-title mb-0"><i class="fas fa-film me-2"></i>Behind the Scenes</h5>
+                            </div>
+                            <div class="card-body">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Tim Burton's first TV series as director</li>
+                                    <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Filmed in Romania for gothic atmosphere</li>
+                                    <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Jenna Ortega learned cello for the role</li>
+                                    <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Custom-designed Nevermore Academy sets</li>
+                                    <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Original Addams Family music references</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="card bg-dark border-warning h-100">
+                            <div class="card-header bg-warning text-dark">
+                                <h5 class="card-title mb-0"><i class="fas fa-award me-2"></i>Awards & Recognition</h5>
+                            </div>
+                            <div class="card-body">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-trophy text-warning me-2"></i>Golden Globe nomination for Best TV Series</li>
+                                    <li class="mb-2"><i class="fas fa-trophy text-warning me-2"></i>Saturn Award for Best Streaming Series</li>
+                                    <li class="mb-2"><i class="fas fa-trophy text-warning me-2"></i>MTV Movie & TV Award nominations</li>
+                                    <li class="mb-2"><i class="fas fa-trophy text-warning me-2"></i>Critics' Choice Award nominations</li>
+                                    <li class="mb-2"><i class="fas fa-trophy text-warning me-2"></i>Over 1 billion hours viewed on Netflix</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fun Facts Table -->
+        <section class="fun-facts py-5">
+            <div class="container">
+                <h2 class="text-center text-warning mb-5">Fun Facts</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="table-responsive">
+                            <table class="table table-dark table-striped table-hover">
+                                <thead class="table-warning">
+                                    <tr>
+                                        <th scope="col"><i class="fas fa-lightbulb me-2"></i>Fact Category</th>
+                                        <th scope="col"><i class="fas fa-info-circle me-2"></i>Interesting Details</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Dance Scene</strong></td>
+                                        <td>Wednesday's viral dance was choreographed by Ortega herself and became a TikTok sensation</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Nevermore Academy</strong></td>
+                                        <td>The school was inspired by real gothic architecture and Tim Burton's visual style</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Wednesday's Style</strong></td>
+                                        <td>Her iconic black and white wardrobe was carefully designed to reflect her personality</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Psychic Visions</strong></td>
+                                        <td>The supernatural elements were created using practical effects and CGI</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Addams Family Legacy</strong></td>
+                                        <td>The series pays homage to the original Addams Family while creating its own story</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>International Success</strong></td>
+                                        <td>Wednesday became Netflix's most-watched English-language series in its first week</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Quote -->
+        <section class="final-quote py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="card bg-dark border-warning text-center">
+                            <div class="card-body p-5">
+                                <blockquote class="blockquote mb-0">
+                                    <p class="h4 text-warning mb-4">"Wednesday is a story about finding your place in the world, even when that world doesn't understand you. It's about embracing your uniqueness and using it as your greatest strength."</p>
+                                    <footer class="blockquote-footer text-light">
+                                        <cite title="Source Title">Tim Burton, Executive Producer</cite>
+                                    </footer>
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4">
+                    <div class="footer-logo d-flex align-items-center">
+                        <i class="fas fa-skull text-warning me-2 fs-4"></i>
+                        <span class="text-warning fw-bold">Wednesday</span>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="footer-links">
+                        <a href="index.html" class="text-light me-3">Home</a>
+                        <a href="episodes.html" class="text-light me-3">Episodes</a>
+                        <a href="characters.html" class="text-light me-3">Characters</a>
+                        <a href="about.html" class="text-light">About</a>
+                    </div>
+                </div>
+                <div class="col-md-4 text-end">
+                    <div class="footer-social">
+                        <a href="#" class="text-warning me-3"><i class="fab fa-facebook fs-5"></i></a>
+                        <a href="#" class="text-warning me-3"><i class="fab fa-twitter fs-5"></i></a>
+                        <a href="#" class="text-warning me-3"><i class="fab fa-instagram fs-5"></i></a>
+                        <a href="#" class="text-warning"><i class="fab fa-youtube fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3 border-warning">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="text-light mb-0">&copy; 2024 Wednesday Fan Site. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

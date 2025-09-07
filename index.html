@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wednesday - Netflix Series</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Video Background -->
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="wednesday-trailer.mp4" type="video/mp4">
+            <source src="wednesday-trailer.webm" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    
+    <!-- Background with overlay -->
+    <div class="background-overlay"></div>
+
+    <!-- Animated Particles -->
+    <div class="particles-overlay" id="particles"></div>
+
+    <!-- Stained Glass Effect -->
+    <div class="stained-glass-effect"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-skull me-2"></i>
+                <span>Wednesday</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                        <i class="fas fa-home me-1"></i> Home
+                    </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="episodes.html">
+                        <i class="fas fa-tv me-1"></i> Episodes
+                    </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="characters.html">
+                        <i class="fas fa-users me-1"></i> Characters
+                    </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                        <i class="fas fa-info-circle me-1"></i> About
+                    </a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search Wednesday...">
+                    <button class="btn btn-outline-warning me-2 search-btn" type="submit">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="login.html" class="btn btn-warning">
+                        <i class="fas fa-sign-in-alt me-1"></i> Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section - Full Space Design -->
+        <section class="hero-fullspace">
+            <div class="container-fluid">
+                <!-- Top Left Corner - Wednesday Quote -->
+                <div class="corner-element top-left">
+                    <div class="quote-box">
+                        <i class="fas fa-quote-left text-warning mb-2"></i>
+                        <p class="quote-text">"I am not interested in popularity contests. I am interested in solving mysteries."</p>
+                        <cite class="quote-author">- Wednesday Addams</cite>
+                    </div>
+                </div>
+
+                <!-- Top Right Corner - Nevermore Badge -->
+                <div class="corner-element top-right">
+                    <div class="badge-box">
+                        <div class="badge-icon">
+                            <i class="fas fa-castle"></i>
+                        </div>
+                        <h4>Nevermore Academy</h4>
+                        <p>Where outcasts belong</p>
+                    </div>
+                </div>
+
+                <!-- Bottom Left Corner - Mystery Elements -->
+                <div class="corner-element bottom-left">
+                    <div class="mystery-box">
+                        <div class="mystery-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h4>Psychic Visions</h4>
+                        <p>Uncover the truth</p>
+                    </div>
+                </div>
+
+                <!-- Bottom Right Corner - Supernatural -->
+                <div class="corner-element bottom-right">
+                    <div class="supernatural-box">
+                        <div class="supernatural-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <h4>Supernatural</h4>
+                        <p>Dark forces await</p>
+                    </div>
+                </div>
+
+                <!-- Center Main Content -->
+                <div class="center-content">
+                    <div class="main-title-container">
+                        <h1 class="main-title">WEDNESDAY</h1>
+                        <div class="title-subtitle">
+                            <span class="subtitle-line">Enter the darkness</span>
+                            <span class="subtitle-line">Discover the mystery</span>
+                            <span class="subtitle-line">Unleash your power</span>
+                        </div>
+                        <div class="cta-buttons">
+                            <a href="episodes.html" class="btn btn-warning btn-lg me-3">
+                                <i class="fas fa-play me-2"></i>EXPLORE
+                            </a>
+                            <a href="about.html" class="btn btn-outline-warning btn-lg">
+                                <i class="fas fa-skull me-2"></i>DISCOVER
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Elements -->
+                <div class="floating-elements">
+                    <div class="floating-icon floating-1">
+                        <i class="fas fa-bat"></i>
+                    </div>
+                    <div class="floating-icon floating-2">
+                        <i class="fas fa-spider"></i>
+                    </div>
+                    <div class="floating-icon floating-3">
+                        <i class="fas fa-ghost"></i>
+                    </div>
+                    <div class="floating-icon floating-4">
+                        <i class="fas fa-crow"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Characters Section -->
+        <section class="featured-characters py-5">
+            <div class="container">
+                <h2 class="text-center text-warning mb-5">The Dark Inhabitants</h2>
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="card bg-dark border-warning h-100 character-card">
+                            <img src="https://i.pinimg.com/1200x/44/e9/8c/44e98ce006d8f385f9fb63442f41a649.jpg" 
+                                 class="card-img-top" alt="Wednesday Addams" style="height: 250px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning">Wednesday Addams</h5>
+                                <p class="card-text text-light">The dark and mysterious protagonist with emerging psychic abilities.</p>
+                                <a href="characters.html" class="btn btn-outline-warning btn-sm">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="card bg-dark border-warning h-100 character-card">
+                            <img src="https://i.pinimg.com/736x/51/d6/59/51d65949e7b22d078907564b64fdf7db.jpg" 
+                                 class="card-img-top" alt="Enid Sinclair" style="height: 250px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning">Enid Sinclair</h5>
+                                <p class="card-text text-light">Wednesday's cheerful werewolf roommate at Nevermore Academy.</p>
+                                <a href="characters.html" class="btn btn-outline-warning btn-sm">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="card bg-dark border-warning h-100 character-card">
+                            <img src="https://i.pinimg.com/1200x/20/4f/df/204fdf866ff46cf31d8258e920d7667f.jpg" 
+                                 class="card-img-top" alt="Gomez & Morticia" style="height: 250px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning">Gomez & Morticia</h5>
+                                <p class="card-text text-light">Wednesday's loving parents and former Nevermore students.</p>
+                                <a href="characters.html" class="btn btn-outline-warning btn-sm">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="card bg-dark border-warning h-100 character-card">
+                            <img src="https://i.pinimg.com/736x/19/0c/d2/190cd2133a44a5bcd43372454f3f1d22.jpg" 
+                                 class="card-img-top" alt="Agnes" style="height: 250px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning">Agnes</h5>
+                                <p class="card-text text-light">A mysterious character with connections to supernatural events.</p>
+                                <a href="characters.html" class="btn btn-outline-warning btn-sm">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seasons Section -->
+        <section class="seasons-preview py-5">
+            <div class="container">
+                <h2 class="text-center text-warning mb-5">The Dark Chapters</h2>
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card bg-dark border-warning h-100 season-card">
+                            <img src="https://i.pinimg.com/1200x/81/bf/35/81bf3542d82ead2d3025eab8209269ab.jpg" 
+                                 class="card-img-top" alt="Season 1" style="height: 300px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning">Season 1</h5>
+                                <p class="card-text text-light">8 Episodes - Wednesday's arrival at Nevermore Academy</p>
+                                <p class="card-text text-light">Follow Wednesday as she navigates her new life and solves supernatural mysteries.</p>
+                                <a href="episodes.html" class="btn btn-warning btn-sm">Enter Now</a>
+                            </div>
+                            <div class="card-footer bg-warning">
+                                <small class="text-dark fw-bold">Available Now</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card bg-dark border-warning h-100 season-card">
+                            <img src="https://i.pinimg.com/736x/e1/48/92/e14892f96f20e33d9886a801a74ca7e9.jpg" 
+                                 class="card-img-top" alt="Season 2" style="height: 300px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning">Season 2</h5>
+                                <p class="card-text text-light">Coming Soon - Deeper mysteries unfold</p>
+                                <p class="card-text text-light">Wednesday returns to face new supernatural threats and darker secrets.</p>
+                                <a href="episodes.html" class="btn btn-outline-warning btn-sm">Coming Soon</a>
+                            </div>
+                            <div class="card-footer bg-secondary">
+                                <small class="text-light fw-bold">Coming Soon</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card bg-dark border-warning h-100 season-card">
+                            <img src="https://i.pinimg.com/736x/f6/16/ab/f616ab2e3c023cb753a5c680f94f0e3a.jpg" 
+                                 class="card-img-top" alt="Season 3" style="height: 300px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning">Season 3</h5>
+                                <p class="card-text text-light">Coming Soon - The ultimate confrontation</p>
+                                <p class="card-text text-light">Wednesday's final year brings the ultimate test of her abilities.</p>
+                                <a href="episodes.html" class="btn btn-outline-warning btn-sm">Coming Soon</a>
+                            </div>
+                            <div class="card-footer bg-secondary">
+                                <small class="text-light fw-bold">Coming Soon</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collage Section -->
+        <section class="collage-section py-5">
+            <div class="container">
+                <h2 class="text-center text-warning mb-5">Wednesday's World</h2>
+                <div class="row">
+                    <div class="col-lg-8 mb-4">
+                        <div class="featured-content">
+                            <div class="featured-card">
+                                <img src="https://i.pinimg.com/736x/f2/53/24/f25324402fb725b7410ee3e316aec6f3.jpg" 
+                                     alt="Wednesday's World" class="collage-image">
+                                <div class="card-overlay">
+                                    <h3>Nevermore Academy</h3>
+                                    <p>Where outcasts find their place</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="side-content">
+                            <div class="collage-card mb-3">
+                                <img src="https://i.pinimg.com/736x/30/16/d6/3016d6279bfe4e440b4a79dddf0d4f1b.jpg" 
+                                     alt="Wednesday's Room" class="collage-image">
+                                <div class="card-overlay">
+                                    <h4>Wednesday's Dorm</h4>
+                                    <p>Her personal space</p>
+                                </div>
+                            </div>
+                            <div class="collage-card">
+                                <img src="https://i.pinimg.com/736x/82/c2/7e/82c27e0353ad0adb69775505bc5b4eff.jpg" 
+                                     alt="Nevermore Interior" class="collage-image">
+                                <div class="card-overlay">
+                                    <h4>Academy Interior</h4>
+                                    <p>Dark corridors</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Section -->
+        <section class="content-section py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="content-card">
+                            <div class="card-icon">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                            <h3>Episodes</h3>
+                            <p>Watch all episodes of Wednesday's mysterious journey at Nevermore Academy.</p>
+                            <a href="episodes.html" class="card-link">Explore Episodes <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="content-card">
+                            <div class="card-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Characters</h3>
+                            <p>Meet the mysterious inhabitants of Nevermore Academy and their supernatural abilities.</p>
+                            <a href="characters.html" class="card-link">Meet Characters <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="content-card">
+                            <div class="card-icon">
+                                <i class="fas fa-info-circle"></i>
+                            </div>
+                            <h3>About Wednesday</h3>
+                            <p>Discover the dark and mysterious world of Wednesday Addams and her story.</p>
+                            <a href="about.html" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Video Controls (Optional) -->
+    <div class="video-controls">
+        <button class="video-control-btn" onclick="toggleVideo()">
+            <i class="fas fa-pause" id="videoToggleIcon"></i>
+        </button>
+        <button class="video-control-btn" onclick="toggleMute()">
+            <i class="fas fa-volume-mute" id="muteToggleIcon"></i>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4">
+                    <div class="footer-logo d-flex align-items-center">
+                        <i class="fas fa-skull text-warning me-2 fs-4"></i>
+                        <span class="text-warning fw-bold">Wednesday</span>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="footer-links">
+                        <a href="index.html" class="text-light me-3">Home</a>
+                        <a href="episodes.html" class="text-light me-3">Episodes</a>
+                        <a href="characters.html" class="text-light me-3">Characters</a>
+                        <a href="about.html" class="text-light">About</a>
+                    </div>
+                </div>
+                <div class="col-md-4 text-end">
+                    <div class="footer-social">
+                        <a href="#" class="text-warning me-3"><i class="fab fa-facebook fs-5"></i></a>
+                        <a href="#" class="text-warning me-3"><i class="fab fa-twitter fs-5"></i></a>
+                        <a href="#" class="text-warning me-3"><i class="fab fa-instagram fs-5"></i></a>
+                        <a href="#" class="text-warning"><i class="fab fa-youtube fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3 border-warning">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="text-light mb-0">&copy; 2024 Wednesday Fan Site. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Video Background Functionality
+        let videoPlaying = true;
+        let videoMuted = true;
+
+        function toggleVideo() {
+            const video = document.querySelector('.video-background video');
+            const icon = document.getElementById('videoToggleIcon');
+
+            if (videoPlaying) {
+                video.pause();
+                icon.className = 'fas fa-play';
+                videoPlaying = false;
+            } else {
+                video.play();
+                icon.className = 'fas fa-pause';
+                videoPlaying = true;
+            }
+        }
+
+        function toggleMute() {
+            const video = document.querySelector('.video-background video');
+            const icon = document.getElementById('muteToggleIcon');
+
+            if (videoMuted) {
+                video.muted = false;
+                icon.className = 'fas fa-volume-up';
+                videoMuted = false;
+            } else {
+                video.muted = true;
+                icon.className = 'fas fa-volume-mute';
+                videoMuted = true;
+            }
+        }
+
+        // Create animated particles
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 50;
+
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 6 + 's';
+                particle.style.animationDuration = (Math.random() * 4 + 4) + 's';
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Check if video is supported
+        function checkVideoSupport() {
+            const video = document.querySelector('.video-background video');
+            if (!video.canPlayType) {
+                document.body.classList.add('no-video');
+            }
+        }
+
+        // Check login status and show welcome message
+        function checkLoginStatus() {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.has('loggedin')) {
+                // Show welcome message if redirected from login
+                const welcomeMessage = document.createElement('div');
+                welcomeMessage.className = 'alert alert-success alert-dismissible fade show position-fixed top-0 start-50 translate-middle-x mt-3';
+                welcomeMessage.style.zIndex = '1060';
+                welcomeMessage.role = 'alert';
+                welcomeMessage.innerHTML = `
+                    <i class="fas fa-check-circle me-2"></i>
+                    Welcome back! You've successfully logged in.
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                `;
+                document.body.appendChild(welcomeMessage);
+                
+                // Remove the loggedin parameter from URL without refreshing
+                const newUrl = window.location.pathname;
+                window.history.replaceState({}, document.title, newUrl);
+                
+                // Auto-dismiss after 5 seconds
+                setTimeout(() => {
+                    const bsAlert = new bootstrap.Alert(welcomeMessage);
+                    bsAlert.close();
+                }, 5000);
+                
+                // Update the login button to show user is logged in
+                const loginBtn = document.querySelector('.login-btn');
+                if (loginBtn) {
+                    loginBtn.innerHTML = '<i class="fas fa-user me-1"></i> My Account';
+                    loginBtn.href = '#';
+                    loginBtn.classList.add('logged-in');
+                    
+                    // Add dropdown functionality
+                    const dropdown = `
+                        <div class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+                            <a class="dropdown-item" href="#"><i class="fas fa-user-circle me-2"></i>Profile</a>
+                            <a class="dropdown-item" href="#"><i class="fas fa-cog me-2"></i>Settings</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item text-danger" href="#" id="logoutBtn">
+                                <i class="fas fa-sign-out-alt me-2"></i>Logout
+                            </a>
+                        </div>
+                    `;
+                    
+                    loginBtn.outerHTML = `
+                        <div class="dropdown">
+                            <button class="btn btn-warning dropdown-toggle" type="button" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fas fa-user me-1"></i> My Account
+                            </button>
+                            ${dropdown}
+                        </div>
+                    `;
+                    
+                    // Add logout functionality
+                    document.addEventListener('click', function(e) {
+                        if (e.target.id === 'logoutBtn') {
+                            e.preventDefault();
+                            // In a real app, you would handle logout here
+                            window.location.href = 'index.html';
+                        }
+                    });
+                }
+            }
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            createParticles();
+            checkVideoSupport();
+            checkLoginStatus();
+
+            // Add loading animation
+            setTimeout(() => {
+                document.body.classList.add('loaded');
+            }, 500);
+        });
+    </script>
+</body>
+</html>
